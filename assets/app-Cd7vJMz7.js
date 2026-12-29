@@ -109,7 +109,7 @@ void main() {
     if (code > 9.5 && code < 10.5) c = vC.rgb * mix(.22, 4., nightish);
   #endif
   #ifdef SCREEN
-    if (code > 10.5) { vec3 p = texture2D(tScreen, vUv).rgb; p = pow(p, vec3(2.2)); vec2 e = fract(vUv * vec2(384., 216.)) - .5; float px = 1. - smoothstep(.0, 1.2, fwidth(vUv.x) * 384.); p *= mix(1., 1.25 - 1.6 * dot(e, e), px); c = p * mix(1.5, 1.15, uW.z); }
+    if (code > 10.5) { vec3 p = texture2D(tScreen, vec2(vUv.x, 1. - vUv.y)).rgb; p = pow(p, vec3(2.2)); vec2 e = fract(vUv * vec2(384., 216.)) - .5; float px = 1. - smoothstep(.0, 1.2, fwidth(vUv.x) * 384.); p *= mix(1., 1.25 - 1.6 * dot(e, e), px); c = p * mix(1.5, 1.15, uW.z); }
   #endif
   #ifdef SHINE
     float f = SHINE * (.04 + .96 * pow(1. - max(dot(-dir, n), 0.), 5.)); vec3 rd = reflect(dir, n); c = mix(c, sky(vec3(rd.x, abs(rd.y), rd.z)), f * clamp(lum(L) * 1.4, .15, 1.));
