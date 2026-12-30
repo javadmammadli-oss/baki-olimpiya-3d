@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "kind": "bos-stadium",
- "buildId": "c8142c1373ab",
+ "buildId": "7e85b5df2288",
  "title": "Bakı Olimpiya Stadionu",
  "city": "Bakı",
  "units": "metre, Y up; x = Blender X, z = -Blender Y",
@@ -62,97 +62,105 @@
  },
  "props": {
   "Tree_A": {
-   "count": 1597,
+   "count": 266,
    "offset": 0,
    "min": [
-    -2556.364,
-    -0.35,
-    -2563.2944
+    -203.46,
+    0.1,
+    -336
    ],
-   "size": 5158.593
+   "size": 656.1
   },
   "Tree_B": {
-   "count": 1597,
-   "offset": 15970,
+   "count": 267,
+   "offset": 2660,
    "min": [
-    -2530.6807,
-    -0.35,
-    -2590.1777
+    -206,
+    0.1,
+    -329
    ],
-   "size": 5179.2642
+   "size": 662
   },
   "Tree_C": {
-   "count": 1596,
-   "offset": 31940,
+   "count": 278,
+   "offset": 5330,
    "min": [
-    -2504.615,
-    -0.35,
-    -2597.7041
+    -197.02,
+    0.1,
+    -332
    ],
-   "size": 5180.3469
+   "size": 640.6
   },
   "Tree_D": {
-   "count": 1596,
-   "offset": 47900,
+   "count": 254,
+   "offset": 8110,
    "min": [
-    -2519.2791,
-    -0.35,
-    -2524.0708
+    -205.06,
+    0.1,
+    -319.5
    ],
-   "size": 5113.9514
+   "size": 646.5
   },
   "Bush_A": {
-   "count": 867,
-   "offset": 63860,
+   "count": 244,
+   "offset": 10650,
    "min": [
-    -486.5,
+    -132,
     0.1,
-    -530
+    -337
    ],
-   "size": 1024.5
+   "size": 623.5
   },
   "Bush_B": {
-   "count": 866,
-   "offset": 72530,
+   "count": 269,
+   "offset": 13090,
    "min": [
-    -490.5,
+    -138.5,
     0.1,
-    -541
+    -336
    ],
-   "size": 1033
+   "size": 626
   },
   "Site_Lamp": {
-   "count": 233,
-   "offset": 81190,
+   "count": 113,
+   "offset": 15780,
    "min": [
-    -486.5,
+    -213,
     0,
-    -522
+    -311.5
    ],
-   "size": 1045.5
+   "size": 630
   },
   "Seat_Master_L2": {
    "count": 1341,
-   "offset": 83520,
+   "offset": 16910,
    "min": [
     -75.27,
     10.7,
     -90
    ],
    "size": 182.68,
-   "light": 96930
+   "light": 30320
   },
   "Armchair": {
    "count": 1112,
-   "offset": 100956,
+   "offset": 34344,
    "min": [
     -80.6938,
     21.18,
     -100.2014
    ],
    "size": 199.8031,
-   "light": 112076
+   "light": 45464
   }
+ },
+ "far": {
+  "half": 1500,
+  "scale": [
+   0.91,
+   0.09
+  ],
+  "plaza": 416.068
  },
  "cameras": {
   "A1": {
@@ -188,19 +196,19 @@
  },
  "files": {
   "chairs.glb": {
-   "bytes": 32424,
-   "sha256": "9474972c5937ce392d7d",
-   "br": 12818
+   "bytes": 36388,
+   "sha256": "8893553e47fceb1f57a6",
+   "br": 13152
   },
   "core.glb": {
-   "bytes": 1758080,
-   "sha256": "0f6aca5e1df8b9bf7565",
-   "br": 1008909
+   "bytes": 1654016,
+   "sha256": "a089c24ea39949dbbfda",
+   "br": 950351
   },
   "detail.glb": {
-   "bytes": 2292944,
-   "sha256": "a2a4edbaa1211cfbfa38",
-   "br": 1247470
+   "bytes": 1532036,
+   "sha256": "61be2cece9a3d90fa028",
+   "br": 1042212
   },
   "facade_bay_day.webp": {
    "bytes": 248390,
@@ -219,14 +227,14 @@
    "sha256": "12249786b194d53f93a7"
   },
   "props.bin": {
-   "bytes": 115412,
-   "sha256": "77a81f0cb6dc6813292f",
-   "br": 76210
+   "bytes": 48800,
+   "sha256": "eb1e6384785f49f64399",
+   "br": 25723
   },
   "roof.glb": {
-   "bytes": 1894336,
-   "sha256": "1d7c1eed045bb3b00cb8",
-   "br": 1062346
+   "bytes": 1761600,
+   "sha256": "b9e11a5a825054283b69",
+   "br": 1071521
   },
   "seat_index.json": {
    "bytes": 68518,
@@ -234,9 +242,9 @@
    "br": 14240
   },
   "seats.bin": {
-   "bytes": 2030192,
-   "sha256": "d85084901162e45bfbaf",
-   "br": 484603
+   "bytes": 1078547,
+   "sha256": "f941c116b3c8b5c39a00",
+   "br": 66460
   },
   "seats_light.bin": {
    "bytes": 253772,
@@ -255,6 +263,10 @@
    "bytes": 1071259,
    "sha256": "21e438b179bc8195c558"
   },
+  "tex/bowl_dayroof_s.ktx2": {
+   "bytes": 287789,
+   "sha256": "387c3832d684dcf28921"
+  },
   "tex/bowl_led.ktx2": {
    "bytes": 369499,
    "sha256": "bdfa5c86774ff7c5d4b9"
@@ -263,25 +275,37 @@
    "bytes": 1161651,
    "sha256": "2ea778d33ed3e9a599d6"
   },
+  "tex/bowl_night_s.ktx2": {
+   "bytes": 314872,
+   "sha256": "e51eae92b08eddc75224"
+  },
   "tex/detail.webp": {
    "bytes": 352640,
    "sha256": "1e257b7fd49bb73f9ea7"
   },
+  "tex/far_day.webp": {
+   "bytes": 2896,
+   "sha256": "6a5006c424fbcfeab242"
+  },
+  "tex/far_night.webp": {
+   "bytes": 3210,
+   "sha256": "b1e2d56bc2a85c199660"
+  },
   "tex/ground_day.ktx2": {
-   "bytes": 396456,
-   "sha256": "642ab01d5b68add5f49d"
+   "bytes": 313327,
+   "sha256": "5fc9e60a0610585bcd74"
   },
   "tex/ground_day_s.ktx2": {
-   "bytes": 156770,
-   "sha256": "a6c7a0f26745ea43b86a"
+   "bytes": 122832,
+   "sha256": "45cf030278b788a31a1b"
   },
   "tex/ground_led.ktx2": {
-   "bytes": 41012,
-   "sha256": "76feca7bb979aa22e6d4"
+   "bytes": 34506,
+   "sha256": "87e8ee6808a732fae1ab"
   },
   "tex/ground_night.ktx2": {
-   "bytes": 330386,
-   "sha256": "0599e8d3018711fc4400"
+   "bytes": 268644,
+   "sha256": "edbaedf4ba1d0e1a8f6b"
   },
   "tex/outer_day.ktx2": {
    "bytes": 285666,
@@ -300,8 +324,8 @@
    "sha256": "bd9ed940a662ee8c0686"
   },
   "tex/pitch_dayroof.ktx2": {
-   "bytes": 275416,
-   "sha256": "4e9a4c73d6cdaaa0879f"
+   "bytes": 155307,
+   "sha256": "5791e3fd06f3c424fa49"
   },
   "tex/pitch_night.ktx2": {
    "bytes": 182575,
