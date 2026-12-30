@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "kind": "bos-stadium",
- "buildId": "c57596a0ee3e",
+ "buildId": "dc6849fd9d29",
  "title": "Bakı Olimpiya Stadionu",
  "city": "Bakı",
  "units": "metre, Y up; x = Blender X, z = -Blender Y",
@@ -127,20 +127,9 @@
    "size": 1034,
    "light": 19400
   },
-  "Car": {
-   "count": 535,
-   "offset": 20300,
-   "min": [
-    -338.8937,
-    -0.12,
-    -541.7413
-   ],
-   "size": 892.3091,
-   "light": 25650
-  },
   "Site_Lamp": {
    "count": 259,
-   "offset": 27256,
+   "offset": 20300,
    "min": [
     -486.5,
     0,
@@ -150,25 +139,25 @@
   },
   "Seat_Master_L2": {
    "count": 1341,
-   "offset": 29846,
+   "offset": 22890,
    "min": [
     -75.27,
     10.7,
     -90
    ],
    "size": 182.68,
-   "light": 43256
+   "light": 36300
   },
   "Armchair": {
    "count": 1112,
-   "offset": 47280,
+   "offset": 40324,
    "min": [
     -80.6938,
     21.18,
     -100.2014
    ],
    "size": 199.8031,
-   "light": 58400
+   "light": 51444
   }
  },
  "far": {
@@ -223,9 +212,9 @@
    "br": 982289
   },
   "detail.glb": {
-   "bytes": 1560236,
-   "sha256": "39da59023dd909d408a0",
-   "br": 1055318
+   "bytes": 1555516,
+   "sha256": "e7e626beb261bc934ae7",
+   "br": 1052735
   },
   "facade_bay_day.webp": {
    "bytes": 195574,
@@ -244,9 +233,9 @@
    "sha256": "c79655b87a87f841ec34"
   },
   "props.bin": {
-   "bytes": 61736,
-   "sha256": "76057cc79fe28aee4591",
-   "br": 31777
+   "bytes": 54780,
+   "sha256": "8ca600d45b133364520a",
+   "br": 26921
   },
   "roof.glb": {
    "bytes": 1752656,
@@ -301,28 +290,28 @@
    "sha256": "2991cb695e531756096b"
   },
   "tex/far_day.webp": {
-   "bytes": 16872,
-   "sha256": "28d7fce8ed8589d01bc7"
+   "bytes": 16922,
+   "sha256": "ee10d2ab9b4a075b44da"
   },
   "tex/far_night.webp": {
-   "bytes": 15894,
-   "sha256": "38b30c274daa4fa1dfe9"
+   "bytes": 15404,
+   "sha256": "4001c01a33f4660979cd"
   },
   "tex/ground_day.ktx2": {
-   "bytes": 735613,
-   "sha256": "3408a48593dea0c7a186"
+   "bytes": 730045,
+   "sha256": "7214ce86d8060c21fde3"
   },
   "tex/ground_day_s.ktx2": {
-   "bytes": 245770,
-   "sha256": "9ceabfcd7faf59ba537e"
+   "bytes": 242064,
+   "sha256": "e3c2ee8569069a61a572"
   },
   "tex/ground_led.ktx2": {
-   "bytes": 44982,
-   "sha256": "2feeaee5dcb7685896d1"
+   "bytes": 41738,
+   "sha256": "6b08c8466af0c28c2ed5"
   },
   "tex/ground_night.ktx2": {
-   "bytes": 449416,
-   "sha256": "717994e3e77b0bf17256"
+   "bytes": 442201,
+   "sha256": "6c43d602e690d70c4de0"
   },
   "tex/leaves.webp": {
    "bytes": 74396,
