@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "kind": "bos-stadium",
- "buildId": "7e85b5df2288",
+ "buildId": "1a8a0b2493f3",
  "title": "Bakı Olimpiya Stadionu",
  "city": "Bakı",
  "units": "metre, Y up; x = Blender X, z = -Blender Y",
@@ -62,105 +62,105 @@
  },
  "props": {
   "Tree_A": {
-   "count": 266,
+   "count": 646,
    "offset": 0,
    "min": [
-    -203.46,
-    0.1,
-    -336
+    -601.2215,
+    -0.35,
+    -549.5145
    ],
-   "size": 656.1
+   "size": 1218.6315
   },
   "Tree_B": {
-   "count": 267,
-   "offset": 2660,
+   "count": 643,
+   "offset": 6460,
    "min": [
-    -206,
-    0.1,
-    -329
+    -599.9882,
+    -0.35,
+    -534.83
    ],
-   "size": 662
+   "size": 1224.1289
   },
   "Tree_C": {
-   "count": 278,
-   "offset": 5330,
+   "count": 624,
+   "offset": 12890,
    "min": [
-    -197.02,
-    0.1,
-    -332
+    -589.603,
+    -0.35,
+    -559.809
    ],
-   "size": 640.6
+   "size": 1195.9586
   },
   "Tree_D": {
-   "count": 254,
-   "offset": 8110,
+   "count": 663,
+   "offset": 19130,
    "min": [
-    -205.06,
-    0.1,
-    -319.5
+    -606.0163,
+    -0.35,
+    -555.4987
    ],
-   "size": 646.5
+   "size": 1232.9555
   },
   "Bush_A": {
-   "count": 244,
-   "offset": 10650,
+   "count": 867,
+   "offset": 25760,
    "min": [
-    -132,
+    -486.5,
     0.1,
-    -337
+    -530
    ],
-   "size": 623.5
+   "size": 1024.5
   },
   "Bush_B": {
-   "count": 269,
-   "offset": 13090,
+   "count": 866,
+   "offset": 34430,
    "min": [
-    -138.5,
+    -490.5,
     0.1,
-    -336
+    -541
    ],
-   "size": 626
+   "size": 1033
   },
   "Site_Lamp": {
-   "count": 113,
-   "offset": 15780,
+   "count": 233,
+   "offset": 43090,
    "min": [
-    -213,
+    -486.5,
     0,
-    -311.5
+    -522
    ],
-   "size": 630
+   "size": 1045.5
   },
   "Seat_Master_L2": {
    "count": 1341,
-   "offset": 16910,
+   "offset": 45420,
    "min": [
     -75.27,
     10.7,
     -90
    ],
    "size": 182.68,
-   "light": 30320
+   "light": 58830
   },
   "Armchair": {
    "count": 1112,
-   "offset": 34344,
+   "offset": 62856,
    "min": [
     -80.6938,
     21.18,
     -100.2014
    ],
    "size": 199.8031,
-   "light": 45464
+   "light": 73976
   }
  },
  "far": {
-  "half": 1500,
+  "half": 2200,
   "scale": [
    0.91,
    0.09
   ],
-  "plaza": 416.068
+  "plaza": 520
  },
  "cameras": {
   "A1": {
@@ -201,14 +201,14 @@
    "br": 13152
   },
   "core.glb": {
-   "bytes": 1654016,
-   "sha256": "a089c24ea39949dbbfda",
-   "br": 950351
+   "bytes": 1675524,
+   "sha256": "e39da44af2def459acc1",
+   "br": 959288
   },
   "detail.glb": {
-   "bytes": 1532036,
-   "sha256": "61be2cece9a3d90fa028",
-   "br": 1042212
+   "bytes": 1529604,
+   "sha256": "71155bacd4458da169e5",
+   "br": 1042003
   },
   "facade_bay_day.webp": {
    "bytes": 248390,
@@ -227,9 +227,9 @@
    "sha256": "12249786b194d53f93a7"
   },
   "props.bin": {
-   "bytes": 48800,
-   "sha256": "eb1e6384785f49f64399",
-   "br": 25723
+   "bytes": 77312,
+   "sha256": "7c0dd4926771ccd7bac1",
+   "br": 47580
   },
   "roof.glb": {
    "bytes": 1761600,
@@ -284,28 +284,28 @@
    "sha256": "1e257b7fd49bb73f9ea7"
   },
   "tex/far_day.webp": {
-   "bytes": 2896,
-   "sha256": "6a5006c424fbcfeab242"
+   "bytes": 9848,
+   "sha256": "a7ee324a6f523bd20e37"
   },
   "tex/far_night.webp": {
-   "bytes": 3210,
-   "sha256": "b1e2d56bc2a85c199660"
+   "bytes": 10562,
+   "sha256": "40939d123c5e74d0cb24"
   },
   "tex/ground_day.ktx2": {
-   "bytes": 313327,
-   "sha256": "5fc9e60a0610585bcd74"
+   "bytes": 396456,
+   "sha256": "642ab01d5b68add5f49d"
   },
   "tex/ground_day_s.ktx2": {
-   "bytes": 122832,
-   "sha256": "45cf030278b788a31a1b"
+   "bytes": 156770,
+   "sha256": "a6c7a0f26745ea43b86a"
   },
   "tex/ground_led.ktx2": {
-   "bytes": 34506,
-   "sha256": "87e8ee6808a732fae1ab"
+   "bytes": 41012,
+   "sha256": "76feca7bb979aa22e6d4"
   },
   "tex/ground_night.ktx2": {
-   "bytes": 268644,
-   "sha256": "edbaedf4ba1d0e1a8f6b"
+   "bytes": 330386,
+   "sha256": "0599e8d3018711fc4400"
   },
   "tex/outer_day.ktx2": {
    "bytes": 285666,
