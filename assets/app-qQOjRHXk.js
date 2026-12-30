@@ -129,7 +129,7 @@ void main() {
       vec2 q = floor(vec2(atan(vP.z, vP.x) * 144. / 1.25, vP.y / 2.1)); c += vec3(1., .36, .045) * (.30 + pow(hash12(q), 1.6)) * .75 * uW.z * step(143., length(vP.xz)) * step(vP.y, 12.); }
     c /= max(alpha, .05);
   #endif
-  if (uWater > .5 && vP.y < -1.4 && dot(vP.xz, vP.xz) > 2.5e5) { // the lake: ripples turn the mirror upwards, so it shows the blue of the sky and not only the white above the horizon
+  if (uWater > .5 && vP.y < -2.55 && g.y > .5) { // the lake (level -2.6; nothing else lies flat that low): ripples turn the mirror upwards, so it shows the blue of the sky and not only the white above the horizon
     float w = texture(uDet, vec3(vP.xz * vec2(.004, .011), 7.)).r + texture(uDet, vec3(vP.zx * .0017 + .3, 7.)).r - 1.; vec3 r = reflect(dir, vec3(0., 1., 0.));
     c = mix(vec3(.012, .03, .036) * (uW.x + uW.y + .12 * uW.z), sky(normalize(vec3(r.x, r.y + .05 + .16 * w * uDetOn, r.z))), .10 + .72 * pow(1. - abs(dir.y), 5.));
   }
@@ -235,7 +235,7 @@ vec3 chairLight(vec3 q, vec3 n, float ao, float yaw, out float sunOut) {
         if (position.z < .5) { vec4 v = viewMatrix * vec4(at, 1.); v.xy += position.xy * (3. + dist * .0016); gl_Position = projectionMatrix * v; }
         else {
           // the lamps stand behind the shore: the reflection begins where the line to the viewer reaches the lake
-          vec2 d = c.xz - at.xz, a = (vec2(-3600., -900.) - at.xz) / d, b = (vec2(900., 3600.) - at.xz) / d; float in_ = max(max(min(a.x, b.x), min(a.y, b.y)), 0.), out_ = min(max(a.x, b.x), max(a.y, b.y)), t = in_ + .012 + position.y * min(.10 + .24 * id, max(out_ - in_, 0.) * .8); p = vec3(mix(at.xz, c.xz, t), -.5).xzy; p.xz += vec2(-to.y, to.x) * position.x * dist * (1. - t) * .0011; gl_Position = projectionMatrix * viewMatrix * vec4(p, 1.); }
+          vec2 d = c.xz - at.xz, a = (vec2(-3600., -900.) - at.xz) / d, b = (vec2(900., 3600.) - at.xz) / d; float in_ = max(max(min(a.x, b.x), min(a.y, b.y)), 0.), out_ = min(max(a.x, b.x), max(a.y, b.y)), t = in_ + .012 + position.y * min(.10 + .24 * id, max(out_ - in_, 0.) * .8); p = vec3(mix(at.xz, c.xz, t), -2.3).xzy; p.xz += vec2(-to.y, to.x) * position.x * dist * (1. - t) * .0011; gl_Position = projectionMatrix * viewMatrix * vec4(p, 1.); }
         vQ = position; vA = vec2(uW.z * (.45 + .55 * id) * exp(-dist / 5200.), at.x + position.y * dist * .3); if (uW.z < .01) gl_Position = vec4(2., 2., 2., 1.);
       }`,fragmentShader:`varying vec3 vQ; varying vec2 vA;
       void main() {
